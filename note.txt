@@ -1,0 +1,11 @@
+1 - Problèmes
+    - Créer les variables de sessions contenant les id de l'otakus pour afficher ses données;
+    - Faire en sorte que la nav de base.php contienne toujours les catégories quelque soit la page;
+
+
+2 - A Faire 
+    - Régler les problèmes
+    - Tester le CRUD des taches et des catégories
+    - Terminer le landing page
+    - Implémenter la fonctionnalité compte pour les utilisateurs
+    - Coder le MVC Admin 

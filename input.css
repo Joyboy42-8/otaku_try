@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+    --color-bg: #1e1e2c;
+    --color-nav-bg: #252538;
+    --color-main-bg: #2A2A40;
+    --color-primary: #d67bff;
+    --color-secondary: #4ad9ff;
+    --color-tertiary: #ff5f9e;
+    --color-fourth: #FFC300; 
+    --color-text-color: #ffffff;
+    --color-second-text: #aaaaaa;
+    --color-transparent: rgb(170, 170, 170, 0.1);
+    --font-titre: "Comfortaa", sans-serif;
+    --font-texte: "Nunito", sans-serif;
+    --font-cursive: cursive;
+}
